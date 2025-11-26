@@ -1,5 +1,5 @@
 // Configuration: how many products to show per page
-const ITEMS_PER_PAGE = 6; // default value
+const ITEMS_PER_PAGE = 4; // default value
 
 // Dummy product data
 const products = [
